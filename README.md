@@ -1,4 +1,4 @@
-![Polycloud — You don't know the cloud](public/press/header.png)
+![Polycloud — You don't know the cloud](apps/site/public/press/header.png)
 
 # polycloud.fr
 
